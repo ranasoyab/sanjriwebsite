@@ -7,7 +7,7 @@
 
 ## 🌐 Live Website
 
-**URL:** [sanjriyouthfoundation.com](https://sanjriyouthfoundation.com) *(or your Netlify URL)*  
+**URL:** [sanjriyouthfoundation.com](https://sanjriyouthfoundation.com) 
 **Facebook:** [Sanjri Youth Foundation](https://www.facebook.com/share/17QJpF1PeW/?mibextid=wwXIfr)
 
 ---
